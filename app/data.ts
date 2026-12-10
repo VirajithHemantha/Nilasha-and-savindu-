@@ -25,25 +25,29 @@ export const F = {
 };
 
 export const invitation = {
-  bride: "Nethmi",
-  groom: "Kavindu",
-  initials: ["N", "K"] as const,
+  bride: "Nilasha",
+  groom: "Savindu",
+  initials: ["N", "S"] as const,
+  parents: {
+    bride: "Mr. & Mrs. Ediriweera",
+    groom: "Mr. & Mrs. Weerasekara",
+  },
   // ISO date-time with Sri Lanka offset — drives the countdown & calendar links
-  weddingStart: "2027-12-12T09:45:00+05:30",
-  weddingEnd: "2027-12-12T23:30:00+05:30",
-  dateLong: "Sunday, December 12, 2027",
-  dateShort: "12 . 12 . 27",
-  rsvpBy: "Kindly respond by the 15th of November 2027",
+  weddingStart: "2027-01-29T09:00:00+05:30",
+  weddingEnd: "2027-01-29T16:00:00+05:30",
+  dateLong: "Friday, January 29, 2027",
+  dateShort: "29 . 01 . 27",
+  timeLabel: "9:00 AM onwards",
+  rsvpBy: "Kindly respond at your earliest convenience",
   maxGuests: 4,
 
   // Photos (set to null to show the "Your photo" placeholder)
   heroPhoto: "/photos/hero.webp" as string | null,
   storyPhoto: "/photos/story.webp" as string | null,
 
-
   events: [
-    { icon: "rings", title: "PORUWA CEREMONY", time: "9:45 AM", place: "Jetwing Lighthouse, Galle", detail: "Traditional Poruwa ceremony on the Ocean Lawn" },
-    { icon: "utensils", title: "RECEPTION", time: "6:30 PM", place: "Jetwing Lighthouse, Galle", detail: "Dinner, music and dancing in the Ballroom" },
+    { icon: "utensils", title: "RECEPTION", time: "9:00 AM Onwards", place: "Kamata Hotel, Ambalantota", detail: "Welcoming our guests to celebrate with us" },
+    { icon: "rings", title: "PORUWA CEREMONY", time: "9:54 AM", place: "Kamata Hotel, Ambalantota", detail: "Traditional Poruwa ceremony at the auspicious time" },
   ],
 
   dressCode: {
@@ -53,8 +57,8 @@ export const invitation = {
   },
 
   venue: {
-    name: "Jetwing Lighthouse",
-    address: "Dadella, Galle 80000, Sri Lanka",
+    name: "Kamata Hotel",
+    address: "Ambalantota, Sri Lanka",
+    mapUrl: "https://maps.app.goo.gl/BRT14cHd7unLGV5r5?g_st=aw",
   },
-
 };
