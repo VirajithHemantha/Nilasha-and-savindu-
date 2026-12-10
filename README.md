@@ -6,7 +6,6 @@ Next.js 15 + Tailwind CSS v4 + Framer Motion digital wedding invitation.
 
 ```bash
 npm install
-cp .env.example .env.local   # then paste your Apps Script URL
 npm run dev
 ```
 
@@ -24,7 +23,7 @@ RSVPs and wishes are saved to separate `RSVP` and `Wishes` sheets (headers are c
 Wishes are only sent to the sheet; they are never shown on the invitation.
 
 1. Follow the setup steps at the top of `apps-script/Code.gs`.
-2. Set `GOOGLE_SCRIPT_URL` in `.env.local` and in your hosting provider's environment variables.
+2. The web app URL is built into `app/api/submit/route.ts` (an optional `GOOGLE_SCRIPT_URL` env var overrides it).
 
 ## Edit the content
 
