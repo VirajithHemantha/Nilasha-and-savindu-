@@ -1,21 +1,29 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Cinzel_Decorative,
-  Cormorant_Garamond,
-  Marcellus,
-  Mea_Culpa,
-  Montserrat,
-  Playfair_Display,
-} from "next/font/google";
+import localFont from "next/font/local";
 import { invitation } from "./data";
 import "./globals.css";
 
-const cinzel = Cinzel_Decorative({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-cinzel-decorative" });
-const mea = Mea_Culpa({ subsets: ["latin"], weight: "400", variable: "--font-mea" });
-const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat" });
-const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-sn-body" });
-const playfair = Playfair_Display({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-serif" });
-const marcellus = Marcellus({ subsets: ["latin"], weight: "400", variable: "--font-marcellus" });
+// Fonts are self-hosted (app/fonts) so builds never depend on downloading from Google Fonts.
+const cinzel = localFont({
+  src: [
+    { path: "./fonts/CinzelDecorative-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/CinzelDecorative-700-normal.woff2", weight: "700", style: "normal" },
+  ],
+  variable: "--font-cinzel-decorative",
+  display: "swap",
+});
+const mea = localFont({ src: "./fonts/MeaCulpa-400-normal.woff2", weight: "400", variable: "--font-mea", display: "swap" });
+const montserrat = localFont({ src: "./fonts/Montserrat.woff2", weight: "100 900", variable: "--font-montserrat", display: "swap" });
+const cormorant = localFont({
+  src: [
+    { path: "./fonts/CormorantGaramond-normal.woff2", weight: "300 700", style: "normal" },
+    { path: "./fonts/CormorantGaramond-italic.woff2", weight: "300 700", style: "italic" },
+  ],
+  variable: "--font-sn-body",
+  display: "swap",
+});
+const playfair = localFont({ src: "./fonts/PlayfairDisplay.woff2", weight: "400 900", variable: "--font-serif", display: "swap" });
+const marcellus = localFont({ src: "./fonts/Marcellus-400-normal.woff2", weight: "400", variable: "--font-marcellus", display: "swap" });
 
 export const metadata: Metadata = {
   title: `${invitation.bride} & ${invitation.groom} — Wedding Invitation`,
