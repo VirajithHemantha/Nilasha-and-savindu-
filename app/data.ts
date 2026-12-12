@@ -42,12 +42,12 @@ export const invitation = {
   maxGuests: 4,
 
   // Photos (set to null to show the "Your photo" placeholder)
-  heroPhoto: "/photos/hero.webp" as string | null,
+  heroPhoto: "/photos/couple.webp" as string | null,
   storyPhoto: "/photos/story.webp" as string | null,
 
   events: [
-    { icon: "utensils", title: "RECEPTION", time: "9:00 AM Onwards", place: "Kamata Hotel, Ambalantota", detail: "Welcoming our guests to celebrate with us" },
-    { icon: "rings", title: "PORUWA CEREMONY", time: "9:54 AM", place: "Kamata Hotel, Ambalantota", detail: "Traditional Poruwa ceremony at the auspicious time" },
+    { icon: "utensils", title: "RECEPTION", time: "9:00 AM Onwards", place: "Kamatha Hotel, Ambalantota", detail: "Welcoming our guests to celebrate with us" },
+    { icon: "rings", title: "PORUWA CEREMONY", time: "9:54 AM", place: "Kamatha Hotel, Ambalantota", detail: "Traditional Poruwa ceremony at the auspicious time" },
   ],
 
   dressCode: {
@@ -57,7 +57,7 @@ export const invitation = {
   },
 
   venue: {
-    name: "Kamata Hotel",
+    name: "Kamatha Hotel",
     address: "Ambalantota, Sri Lanka",
     mapUrl: "https://maps.app.goo.gl/BRT14cHd7unLGV5r5?g_st=aw",
   },
